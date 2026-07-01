@@ -1,0 +1,9 @@
+backtrader>=1.9,<2
+ccxt>=4.4,<5
+matplotlib>=3.11,<3.12
+openai>=1.58,<2
+pandas>=2.2,<3
+pydantic>=2.13,<3
+python-dotenv>=1,<2
+pytest>=8,<9
+requests>=2.31,<3

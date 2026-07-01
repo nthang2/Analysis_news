@@ -1,0 +1,1 @@
+"""Backtrader-independent trading logic."""

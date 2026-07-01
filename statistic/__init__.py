@@ -1,0 +1,2 @@
+"""Event reaction statistics package."""
+
